@@ -1,10 +1,10 @@
 # syli
 
-**Seu agente de IA responde ao recrutador por você, 24 horas por dia.**
+**O agente de IA de quem está migrando ou iniciando na carreira.**
 
-Ele conhece a sua história, explica por que você quer mudar de carreira e ajuda você na busca pela vaga.
+Ele conhece a sua história e responde ao recrutador por você, 24 horas por dia, enquanto os outros candidatos esperam ser chamados para explicar.
 
-O Syli é para quem muda de carreira ou busca a primeira vaga. Você conta a sua história, e o seu currículo passa a ter um link em que o agente responde às perguntas.
+Você conta a sua história, e o seu currículo passa a ter um link em que o agente responde às perguntas.
 
 A entrevista está em preparação. [Deixe o seu e-mail](https://www.sylision.com) e avisamos quando ela abrir.
 
