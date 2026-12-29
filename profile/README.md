@@ -4,6 +4,8 @@
 
 Ele conhece a sua história e responde ao recrutador por você, 24 horas por dia, enquanto os outros candidatos esperam ser chamados para explicar.
 
+Em dezembro de 2026, o Syli foi selecionado pelo programa [ElevenLabs Grants](https://elevenlabs.io/startup-grants).
+
 Você conta a sua história, e o seu currículo passa a ter um link em que o agente responde às perguntas.
 
 A entrevista está em preparação. [Deixe o seu e-mail](https://www.sylision.com) e avisamos quando ela abrir.
