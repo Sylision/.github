@@ -1,8 +1,10 @@
 # syli
 
-**O currículo que responde ao recrutador por você.**
+**Seu agente de IA responde ao recrutador por você, 24 horas por dia.**
 
-O Syli é uma plataforma para quem muda de carreira ou busca a primeira vaga. Você conta a sua história, e o seu currículo passa a ter um link que responde às perguntas do recrutador.
+Ele conhece a sua história, explica por que você quer mudar de carreira e ajuda você na busca pela vaga.
+
+O Syli é para quem muda de carreira ou busca a primeira vaga. Você conta a sua história, e o seu currículo passa a ter um link em que o agente responde às perguntas.
 
 A entrevista está em preparação. [Deixe o seu e-mail](https://www.sylision.com) e avisamos quando ela abrir.
 
